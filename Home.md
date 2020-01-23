@@ -2,3 +2,6 @@
 
 Torsdag 16 januari:
 Påbörjade med projektplanen samt ett ER-diagram. 
+
+Torsdag 23 januari:
+Jag fortsatte med ER-diagrammet och implementerade det i en SQLite3 databas. Den första databasen hanterar användardata med en tabell för användare, grupper och behörigheter.  Kardinaliteten mellan användare och grupper är en-till-många medan kardinaliteten mellan grupper och behörighet är många-till-många. Dessutom började jag skissa på sidan för ett CRUD-gränssnitt för sensorerna. Datan för sensorerna saknar kardinalitet till resten så den kan lika gärna sparas i en separat databas.
