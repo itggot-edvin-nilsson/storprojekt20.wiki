@@ -8,3 +8,6 @@ Jag fortsatte med ER-diagrammet och implementerade det i en SQLite3 databas. Den
 
 Torsdag 30 januari:
 Idag har jag skapat app.rb-filen och lagt till statiska rutter som följer "restful routes" för de olika vyerna samt har jag påbörjat på ett inloggningssystem. Jag har även lagt till css. 
+
+Torsdag 6 februari:
+Jag har fortsatt på inloggningssystemet och även fixat så att man kan registrera användare. Inloggningssystemet fungerar så att efter en inloggning eller aktivitet på hemsidan är inloggningen endast aktiv i 20 minuter. Sedan behöver man logga in på nytt. Detta på grund av säkerhetsskäl ifall någon lyckas sno din kaka från din kakburk.
