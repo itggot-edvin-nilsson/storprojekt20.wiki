@@ -11,3 +11,6 @@ Idag har jag skapat app.rb-filen och lagt till statiska rutter som följer "rest
 
 Torsdag 6 februari:
 Jag har fortsatt på inloggningssystemet och även fixat så att man kan registrera användare. Inloggningssystemet fungerar så att efter en inloggning eller aktivitet på hemsidan är inloggningen endast aktiv i 20 minuter. Sedan behöver man logga in på nytt. Detta på grund av säkerhetsskäl ifall någon lyckas sno din kaka från din kakburk.
+
+Torsdag 20 februari:
+Idag har jag främst omstrukturerat min kod för enligt Model–view–controller strukturen och flyttat och skrivit om kod från kontrollern app.rb till modellen model.rb. Dessutom har jag uppdaterat CSS:en och vyerna samt fixat till några fel med inloggningen. Jag har även lagt till möjligheten att logga ut. 
