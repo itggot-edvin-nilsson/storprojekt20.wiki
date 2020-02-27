@@ -14,3 +14,6 @@ Jag har fortsatt på inloggningssystemet och även fixat så att man kan registr
 
 Torsdag 20 februari:
 Idag har jag främst omstrukturerat min kod för enligt Model–view–controller strukturen och flyttat och skrivit om kod från kontrollern app.rb till modellen model.rb. Dessutom har jag uppdaterat CSS:en och vyerna samt fixat till några fel med inloggningen. Jag har även lagt till möjligheten att logga ut. 
+
+Torsdag 27 februari:
+Under dagens lektion har jag fixat så att http-förfrågningar om sensordata och kamerabilder vidarebefordras till LifeTech-servern. För sensordatan fungerar servern som en proxy eftersom webbläsare ofta blockerar XMLHttpRequest från en annan toppdomän (origin). Dessutom har jag lagt till kameravyn, mediavyn samt en 404-sida.
