@@ -17,3 +17,6 @@ Idag har jag främst omstrukturerat min kod för enligt Model–view–controlle
 
 Torsdag 27 februari:
 Under dagens lektion har jag fixat så att http-förfrågningar om sensordata och kamerabilder vidarebefordras till LifeTech-servern. För sensordatan fungerar servern som en proxy eftersom webbläsare ofta blockerar XMLHttpRequest från en annan toppdomän (origin). Dessutom har jag lagt till kameravyn, mediavyn samt en 404-sida.
+
+Torsdag 12 mars:
+Idag har jag fixat så att man kan ändra sitt lösenord.
