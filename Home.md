@@ -20,3 +20,6 @@ Under dagens lektion har jag fixat så att http-förfrågningar om sensordata oc
 
 Torsdag 12 mars:
 Idag har jag fixat så att man kan ändra sitt lösenord.
+
+Torsdag 18 mars:
+Idag har fixat min andra databas för sensorer samt påbörjat ett CRUD-interface. CRUD-gränssnittet är uppbyggt med html-table. Dessutom har jag fixat så att den hämtar grupperna och sensortyperna från databasen.
