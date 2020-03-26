@@ -21,5 +21,8 @@ Under dagens lektion har jag fixat så att http-förfrågningar om sensordata oc
 Torsdag 12 mars:
 Idag har jag fixat så att man kan ändra sitt lösenord.
 
-Torsdag 18 mars:
+Torsdag 19 mars:
 Idag har fixat min andra databas för sensorer samt påbörjat ett CRUD-interface. CRUD-gränssnittet är uppbyggt med html-table. Dessutom har jag fixat så att den hämtar grupperna och sensortyperna från databasen.
+
+Torsdag 26 mars:
+Jag har fortsatt med CRUD-gränssnittet för sensorer samt påbörjat på behörighetsystemet. Dessutom fick jag feedback på mitt arbete hittills. Varje användare har en tilldelat grupp och vardera grupper har vissa behörigheter. I databasen är det en många-till-många relationen eftersom en grupp kan ha flera behörigheter samt kan en behörighet has av flera grupper. I SQL-förfrågan för om man har behörighet krävdes användningen av inner join för att göra det i en förfrågan.
