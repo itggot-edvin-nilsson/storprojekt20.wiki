@@ -26,3 +26,6 @@ Idag har fixat min andra databas för sensorer samt påbörjat ett CRUD-interfac
 
 Torsdag 26 mars:
 Jag har fortsatt med CRUD-gränssnittet för sensorer samt påbörjat på behörighetsystemet. Dessutom fick jag feedback på mitt arbete hittills. Varje användare har en tilldelat grupp och vardera grupper har vissa behörigheter. I databasen är det en många-till-många relationen eftersom en grupp kan ha flera behörigheter samt kan en behörighet has av flera grupper. I SQL-förfrågan för om man har behörighet krävdes användningen av inner join för att göra det i en förfrågan.
+
+Torsdag 16 april: 
+Idag har jag mestadels lagt till Yard dokumentation för min kod.
