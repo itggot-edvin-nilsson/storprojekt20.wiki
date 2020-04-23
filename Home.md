@@ -29,3 +29,6 @@ Jag har fortsatt med CRUD-gränssnittet för sensorer samt påbörjat på behör
 
 Torsdag 16 april: 
 Idag har jag mestadels lagt till Yard dokumentation för min kod.
+
+Torsdag 23 april:
+Idag har jag lagt till administratörsverktyg där man kan ändra behörigheter för olika grupper samt ta bort registrerade användare. Behörighetssystemet använder nu rätt regex i en before-block. Ett problem jag stötte på var att regex i sinatra automatiskt lägger till ^ och $ i början och i slutet vilket var lite förvirrande.
